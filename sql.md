@@ -26,3 +26,24 @@ Q:9. Display employees with rounded salary to nearest hundred.
 <img width="816" height="421" alt="image" src="https://github.com/user-attachments/assets/ab58c004-615a-4a11-99f7-b9f6c249932d" />
 
 Q:10. Show employee details along with experience in years.
+<img width="803" height="355" alt="image" src="https://github.com/user-attachments/assets/5053beca-08f3-4711-97fb-93a4fb3644c0" />
+
+Q:11. Find the number of employees in each department
+<img width="810" height="343" alt="image" src="https://github.com/user-attachments/assets/afadae49-ec59-4b29-adc3-2b2831b19ccb" />
+
+Q:12. Display department-wise average salary.
+<img width="812" height="422" alt="image" src="https://github.com/user-attachments/assets/20ce5631-6093-4547-8568-81e586f68024" />
+
+Q:13. Show maximum salary in each department.
+<img width="811" height="428" alt="image" src="https://github.com/user-attachments/assets/a128c518-9e3a-4835-87e6-fc20e67f8e82" />
+
+Q:14. Find departments having more than 5 employees.
+<img width="803" height="232" alt="image" src="https://github.com/user-attachments/assets/79ac1311-5e3d-45ac-89f1-e30f73ee3c28" />
+
+Q:Display department-wise total salary expense.
+<img width="806" height="410" alt="image" src="https://github.com/user-attachments/assets/f563be99-6388-4c87-a192-12636c2f8d9e" />
+
+Q:25. Display employees who earn the second highest salary.
+<img width="822" height="173" alt="image" src="https://github.com/user-attachments/assets/c908594b-0ff5-4ba6-a989-3b87fb7f68d6" />
+
+
