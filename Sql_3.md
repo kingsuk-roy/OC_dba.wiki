@@ -39,8 +39,10 @@
 <img width="807" height="406" alt="image" src="https://github.com/user-attachments/assets/70f844b5-f346-4a5d-9951-e24fcfb55216" />
 
 16. Write a query to show employees who do not have a manager.
+<img width="816" height="170" alt="image" src="https://github.com/user-attachments/assets/13c38657-cfb9-4ae8-9431-4a03996fdf3e" />
 
 17. Display job title and total salary paid for each job role.
+
 18. List employees working in departments located in the United States.
 19. Write a query to display employees and their previous job history (use JOB_HISTORY
 table).
