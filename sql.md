@@ -84,5 +84,6 @@ Q:Display department-wise total salary expense.
 
 Q:25. Display employees who earn the second highest salary.
 <img width="822" height="173" alt="image" src="https://github.com/user-attachments/assets/c908594b-0ff5-4ba6-a989-3b87fb7f68d6" />
+king
 
 
