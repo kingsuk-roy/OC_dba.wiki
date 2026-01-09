@@ -1,4 +1,4 @@
-Q:1. # Display employee full name by concatenating FIRST_NAME and LAST_NAME
+=head1 Q:1. # Display employee full name by concatenating FIRST_NAME and LAST_NAME
 <img width="812" height="262" alt="image" src="https://github.com/user-attachments/assets/c984be68-3a1f-4f1a-886f-e9e17f291e64" />
 
 Q:Show employee FIRST_NAME in uppercase and LAST_NAME in lowercase.
