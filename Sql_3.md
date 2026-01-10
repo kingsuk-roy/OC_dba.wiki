@@ -49,5 +49,7 @@
 
 19. Write a query to display employees and their previous job history (use JOB_HISTORY
 table).
+<img width="806" height="398" alt="image" src="https://github.com/user-attachments/assets/e706a1bd-3e90-4c4e-a63f-4d7a784c1c04" />
 
 20. Display employees who changed jobs within the same department
+<img width="821" height="248" alt="image" src="https://github.com/user-attachments/assets/1779d486-6f15-4d60-b86d-738954eb845c" />
