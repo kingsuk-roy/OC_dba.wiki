@@ -42,8 +42,12 @@
 <img width="816" height="170" alt="image" src="https://github.com/user-attachments/assets/13c38657-cfb9-4ae8-9431-4a03996fdf3e" />
 
 17. Display job title and total salary paid for each job role.
+<img width="792" height="340" alt="image" src="https://github.com/user-attachments/assets/bffa002c-9fe9-424c-9205-0ae2e90bbfa6" />
 
 18. List employees working in departments located in the United States.
+<img width="808" height="492" alt="image" src="https://github.com/user-attachments/assets/71cf5fd8-a3a6-477b-b280-43adb7fc96d1" />
+
 19. Write a query to display employees and their previous job history (use JOB_HISTORY
 table).
+
 20. Display employees who changed jobs within the same department
