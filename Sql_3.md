@@ -14,6 +14,8 @@
 <img width="813" height="491" alt="image" src="https://github.com/user-attachments/assets/dcde606f-6807-435c-b207-e612941075eb" />
 
 6. List all employees who work in the same department as their manager.
+<img width="813" height="452" alt="image" src="https://github.com/user-attachments/assets/007dbba0-1e55-4d91-a34f-9e5b401cbc66" />
+
 7. Show employees whose salary is greater than their manager’s salary.
 <img width="940" height="176" alt="image" src="https://github.com/user-attachments/assets/1e087f5e-7293-47ec-9370-cb5148d0f1ea" />
 
