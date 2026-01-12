@@ -30,6 +30,8 @@
 <img width="810" height="487" alt="image" src="https://github.com/user-attachments/assets/c3d8527a-a826-45f9-b2ae-83c985198b14" />
 
 11. Display employees hired after their manager was hired.
+<img width="820" height="492" alt="image" src="https://github.com/user-attachments/assets/1acfd441-1d40-41c2-80b1-12fbc47f6558" />
+
 12. Show employee name, department name, country name, and region name.
 <img width="807" height="475" alt="image" src="https://github.com/user-attachments/assets/2db073eb-6ae6-4e32-bd18-139af39b7bda" />
 
