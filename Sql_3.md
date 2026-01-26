@@ -39,6 +39,8 @@
 <img width="816" height="432" alt="image" src="https://github.com/user-attachments/assets/35a34e05-fc45-475c-9fad-bfa333d49bc0" />
 
 14. List employees whose department is located in the same city as their manager’s department.
+<img width="892" height="671" alt="image" src="https://github.com/user-attachments/assets/a686b3b2-78db-4fc9-ae43-84d38fcc2f04" />
+
 15. Display department name, average salary, and maximum salary in each department.
 <img width="807" height="406" alt="image" src="https://github.com/user-attachments/assets/70f844b5-f346-4a5d-9951-e24fcfb55216" />
 
