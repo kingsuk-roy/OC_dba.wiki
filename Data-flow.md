@@ -1,5 +1,6 @@
 <img width="1082" height="474" alt="image" src="https://github.com/user-attachments/assets/447fea6d-a6dc-46bd-839e-dad98a36dcfb" />
-**Flow of data:**
+****Flow of data:****
+
 **How a DQL get execute:**
 
 After logged in database, If any user run a sql query then user process carry the query to database instance, there server process take that query and parsing it in very small part (maybe by letter, character etc... as per requirement) and create one # code.
