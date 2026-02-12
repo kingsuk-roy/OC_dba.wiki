@@ -20,5 +20,6 @@ In redo log file so many statement getting stored how it get identified which on
 **PMON:** We called it as performance monitor, its monitor performance of our database maybe 10 user connected in the data base for any reason 1 user got disconnected maybe network or hardware issues, pmon check that user is not there kill that process as if user not there not required for that server process, pga whatever created at that point of time as its wastage. We also called it cleaner of our database.
 
 **SMON:** System monitor mainly worked for instance recovery, when data based got shut down immediately maybe for any hardware or any issues at that point of time it work. After start up the database at first its come to redo log file check whatever new SCN no is there which get commit that not written in data file its roll forward all those and written in to the data block in data files. 
-kingsuk[text](url)
+
+### ## # kingsuk
 
