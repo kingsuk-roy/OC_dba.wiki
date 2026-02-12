@@ -3,6 +3,8 @@
 <img width="1082" height="474" alt="image" src="https://github.com/user-attachments/assets/447fea6d-a6dc-46bd-839e-dad98a36dcfb" />
 # ****Flow of data:****
 
+
+
 When a data base started there are three part 
                                               
                                               1)Logical area
