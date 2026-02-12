@@ -3,7 +3,7 @@
 
 ******How a DQL get execute:******
 
-After logged in database, If any user run a sql query then user process carry the query to database instance, there server process take that query and parsing it in very small part (maybe by letter, character etc... as per requirement) and create one # code.
+After logged in database, If any user run a sql query then user process carry the query to instance of database , there server process take that query and parsing it in very small part (maybe by letter, character etc... as per requirement) and create one # code.
 After that server process carry that # code and stored in sql are of library cache. There check any kind of syntax error are there or not, if there then sever process back to user for correction, if everything is fine then server process carries to data dictionary.
 In data dictionary all the meta data getting stored over there. In data dictionary checked any kind of semantic error are there or not like table name, column name exists or not like that, if there also any error found server process back to user for correction. If everything fine then server process carries to optimizer.
 In optimizer server process execute the optimum plan for that query, means where less efficiency, less space, and stored it into physical data file as a data block, prior all the process was going on all are virtual.
