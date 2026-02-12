@@ -4,6 +4,7 @@
 # ****Flow of data:****
 
 When a data base started there are three part 
+                                              
                                               1)Logical area.
 
                                               2)Background process.
