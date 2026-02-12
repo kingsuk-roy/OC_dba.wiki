@@ -1,7 +1,14 @@
 <img width="1082" height="474" alt="image" src="https://github.com/user-attachments/assets/447fea6d-a6dc-46bd-839e-dad98a36dcfb" />
 ****Flow of data:****
+When a data base started there are three part 1)Logical area.
+                                              2)Background process.
+                                              3)Physical area.
+<img width="1462" height="178" alt="image" src="https://github.com/user-attachments/assets/8ac31fcb-b2cb-4e66-97c7-f59edf4c8406" />
 
-******How a DQL get execute:******
+
+
+
+****How a DQL get execute:****
 
 After logged in database, If any user run a sql query then user process carry the query to instance of database , there server process take that query and parsing it in very small part (maybe by letter, character etc... as per requirement) and create one # code.
 After that server process carry that # code and stored in sql are of library cache. There check any kind of syntax error are there or not, if there then sever process back to user for correction, if everything is fine then server process carries to data dictionary.
@@ -21,5 +28,5 @@ In redo log file so many statement getting stored how it get identified which on
 
 **SMON:** System monitor mainly worked for instance recovery, when data based got shut down immediately maybe for any hardware or any issues at that point of time it work. After start up the database at first its come to redo log file check whatever new SCN no is there which get commit that not written in data file its roll forward all those and written in to the data block in data files. 
 
-### ## # kingsuk
+
 
