@@ -13,6 +13,9 @@ When a data base started there are three part
 
 <img width="1462" height="178" alt="image" src="https://github.com/user-attachments/assets/8ac31fcb-b2cb-4e66-97c7-f59edf4c8406" />
 
+in logical area share pool and java pool are there, when a DQL get execute then its go through under share pool, library cache, data dictionary and optimizer. If its DDL or DML go through under java pool.
+
+### Background process:
 
 
 
