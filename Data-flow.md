@@ -5,10 +5,8 @@
 
 When a data base started there are three part 
                                               
-                                              1)Logical area.
-
+                                              1)Logical area
                                               2)Background process.
-
                                               3)Physical area.
 
 <img width="1462" height="178" alt="image" src="https://github.com/user-attachments/assets/8ac31fcb-b2cb-4e66-97c7-f59edf4c8406" />
