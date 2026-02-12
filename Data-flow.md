@@ -17,7 +17,14 @@ When a data base started there are three part
 
 in logical area share pool and java pool are there, when a DQL get execute then its go through under share pool, library cache, data dictionary and optimizer. If its DDL or DML go through under java pool.
 
-### Background process:
+# Instance: In our database logical area and background process together we called it as a instance of database, when a user got connect its connect in a instance of database through server process.
+
+#Parsing: When any sql query execute by user, server process first break it small small maybe per word, per character as per requirement then stored it into a sql point of library cache as # code.
+
+There are two types Hard parsing and soft parsing.
+If all those process followed by server process then it called as hard parsing.
+if sql query already exist there in library cache not followed all the steps already execution plan are available that called sot parsing. 
+
 
 
 
