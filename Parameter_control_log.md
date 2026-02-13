@@ -52,11 +52,16 @@ Again alter the database into open state then it will read all the datafiles.
 
 ### ### Creating control files:
 <br>
-Control file is the heart of our database, when any database created by default two control file created, we will create another control file for our safety as its more important, if control file got crash or maybe damage then we get back from that file, we will create that file in different path and different name.
+Control file is the heart of our database, when any database created by default two control file created, but here below image already created one control file ago, we will create another control file for our safety as its more important, if control file got crash or maybe damage then we get back from that file, we will create that file in different path and different name.
 <img width="820" height="307" alt="image" src="https://github.com/user-attachments/assets/861449f7-0334-4446-9a58-9bc5d101b8f4" />
 <dr>
 
-so here in google database have three control files and its running from spfile. Now we create another control file.
+so here in google database have three control files and its running from spfile. Now we will create another control file. Created control file name control04.ctl, in different path saved that file for that created one directory /u01/app/oracle/ctl in this path.
+<dr>
+<img width="816" height="297" alt="image" src="https://github.com/user-attachments/assets/3e07b55a-a743-48ad-911f-f731e7737b26" />
+<dr>
+Creating the the path manually have to copy from control01 to control04
+<img width="730" height="112" alt="image" src="https://github.com/user-attachments/assets/ad2107c7-bab8-483f-b67e-57b23735651a" />
 
  
 
