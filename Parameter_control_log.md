@@ -25,6 +25,7 @@ From that two table adding both we can check our group, size, status, member pat
 
 Now we will change the log sequence, manually we can change. 
 
+
 <img width="940" height="365" alt="image" src="https://github.com/user-attachments/assets/4c37e7b3-6425-4a38-a2f6-f0de549be643" />
 
 
