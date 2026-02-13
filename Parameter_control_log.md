@@ -47,5 +47,9 @@ Again alter the database into open state then it will read all the datafiles.
 ### Different method:
 <img width="628" height="553" alt="image" src="https://github.com/user-attachments/assets/cbae77df-68e3-4053-bf45-d8024e4ec228" />
 
+
+
+kingsuk Roy
+
  
 
