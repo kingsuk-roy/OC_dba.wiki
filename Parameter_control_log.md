@@ -34,31 +34,18 @@ From the archive list get to know my auto archive is enable or disable, we can c
 
 <img width="940" height="432" alt="image" src="https://github.com/user-attachments/assets/11487098-2f86-432f-80d4-d763ff37f8a8" />
 
-# Adding the member in the group:  
+## Adding the member in the group:  
 
 <img width="940" height="342" alt="image" src="https://github.com/user-attachments/assets/50265c63-30f2-42ae-ba78-549dc3a2bb01" />
 
-Adding the new group 4, more group is required when DDL and DML is in very high frequent.  
+## Adding the new group 4, more group is required when DDL and DML is in very high frequent.  
 <img width="940" height="290" alt="image" src="https://github.com/user-attachments/assets/14a32b6f-78e2-476c-b944-f3c6caede520" />
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-For changing enable to disable or disable to enable database status should be in MOUNT state.
+<br>
+<br>
+## For changing enable to disable or disable to enable database status should be in MOUNT state.
 <img width="663" height="708" alt="image" src="https://github.com/user-attachments/assets/57e568c5-dcf4-4442-af38-0b54151a2801" />
-
- 
-Different method:
+<br><br><br>
+### Different method:
 <img width="628" height="553" alt="image" src="https://github.com/user-attachments/assets/cbae77df-68e3-4053-bf45-d8024e4ec228" />
 
  
