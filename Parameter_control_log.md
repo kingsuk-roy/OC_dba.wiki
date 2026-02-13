@@ -43,7 +43,7 @@ Again alter the database into open state then it will read all the datafiles.
 <br>
 ## For changing enable to disable or disable to enable database status should be in MOUNT state.
 <img width="663" height="708" alt="image" src="https://github.com/user-attachments/assets/57e568c5-dcf4-4442-af38-0b54151a2801" />
-<br><br><br>
+<br><br>
 ### Different method:
 <img width="628" height="553" alt="image" src="https://github.com/user-attachments/assets/cbae77df-68e3-4053-bf45-d8024e4ec228" />
 
