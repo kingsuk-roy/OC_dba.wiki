@@ -64,6 +64,7 @@ so here in google database have three control files and its running from spfile.
 Creating the the path manually have to copy from control01 to control04
 <img width="730" height="112" alt="image" src="https://github.com/user-attachments/assets/ad2107c7-bab8-483f-b67e-57b23735651a" />
 <dr><dr>
+
 Now again startup the database now its showing the new created datafile.
 <img width="820" height="411" alt="image" src="https://github.com/user-attachments/assets/b9ad6086-29bd-41dd-a5e0-552968819cc3" />
 
