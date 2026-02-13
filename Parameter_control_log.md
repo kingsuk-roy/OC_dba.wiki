@@ -49,7 +49,12 @@ Again alter the database into open state then it will read all the datafiles.
 <br>
 ## Different Method
 <br><br><br><br>
-kingsuk Roy
+### Creating control files:
+<br>
+Control file is the heart of our database, when any database created by default two control file created, we will create another control file for our safety as its more important, if control file got crash or maybe damage then we get back from that file, we will create that file in different path and different name.
+<img width="820" height="307" alt="image" src="https://github.com/user-attachments/assets/861449f7-0334-4446-9a58-9bc5d101b8f4" />
+<dr>
+so here in google database have three control files and its running from spfile. Now we create another control file.
 
  
 
