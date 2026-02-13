@@ -18,15 +18,15 @@ Again alter the database into open state then it will read all the datafiles.
 
 <img width="929" height="616" alt="image" src="https://github.com/user-attachments/assets/3148c9f0-603c-4cf4-895f-269d894b4732" />
 
-From that two table adding both we can check our group, size, status, member path etc  
+## From that two table adding both we can check our group, size, status, member path etc  
 
 <img width="940" height="280" alt="image" src="https://github.com/user-attachments/assets/d3fb53b1-c35c-448a-b9a6-bf9686e32a45" />
 <br><br>
 <br>
-Now we will change the log sequence, manually we can change. 
+## Now we will change the log sequence, manually we can change. 
 <img width="940" height="365" alt="image" src="https://github.com/user-attachments/assets/4c37e7b3-6425-4a38-a2f6-f0de549be643" />
 <br><br>
-From the archive list get to know my auto archive is enable or disable, we can change it. 
+## From the archive list get to know my auto archive is enable or disable, we can change it. 
 <img width="790" height="191" alt="image" src="https://github.com/user-attachments/assets/8d118b23-6a81-4956-a54f-e88a4cb9ef7f" />
 <br><br>
 
