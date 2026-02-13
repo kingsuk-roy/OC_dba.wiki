@@ -19,15 +19,29 @@ Again alter the database into open state then it will read all the datafiles.
 
 From that two table adding both we can check our group, size, status, member path etc  
 
+<img width="940" height="280" alt="image" src="https://github.com/user-attachments/assets/d3fb53b1-c35c-448a-b9a6-bf9686e32a45" />
+
+
 Now we will change the log sequence, manually we can change. 
 
+<img width="940" height="365" alt="image" src="https://github.com/user-attachments/assets/4c37e7b3-6425-4a38-a2f6-f0de549be643" />
+
+
 From the archive list get to know my auto archive is enable or disable, we can change it. 
+<img width="790" height="191" alt="image" src="https://github.com/user-attachments/assets/8d118b23-6a81-4956-a54f-e88a4cb9ef7f" />
+
 
 ## How we switch the log sequence, we can change it manually, first group 1 was current and sequence no 16 after log switch group 1 in active group 2 current status and sequence no 17.  
 
-Adding the member in the group:  
+<img width="940" height="432" alt="image" src="https://github.com/user-attachments/assets/11487098-2f86-432f-80d4-d763ff37f8a8" />
+
+# Adding the member in the group:  
+
+<img width="940" height="342" alt="image" src="https://github.com/user-attachments/assets/50265c63-30f2-42ae-ba78-549dc3a2bb01" />
 
 Adding the new group 4, more group is required when DDL and DML is in very high frequent.  
+<img width="940" height="290" alt="image" src="https://github.com/user-attachments/assets/14a32b6f-78e2-476c-b944-f3c6caede520" />
+
 
 
 
@@ -42,7 +56,11 @@ Adding the new group 4, more group is required when DDL and DML is in very high 
 
 
 For changing enable to disable or disable to enable database status should be in MOUNT state.
+<img width="663" height="708" alt="image" src="https://github.com/user-attachments/assets/57e568c5-dcf4-4442-af38-0b54151a2801" />
+
  
 Different method:
+<img width="628" height="553" alt="image" src="https://github.com/user-attachments/assets/cbae77df-68e3-4053-bf45-d8024e4ec228" />
+
  
 
