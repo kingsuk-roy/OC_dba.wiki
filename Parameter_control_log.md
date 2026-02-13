@@ -60,6 +60,7 @@ so here in google database have three control files and its running from spfile.
 <dr>
 <img width="816" height="297" alt="image" src="https://github.com/user-attachments/assets/3e07b55a-a743-48ad-911f-f731e7737b26" />
 <dr>
+
 Creating the the path manually have to copy from control01 to control04
 <img width="730" height="112" alt="image" src="https://github.com/user-attachments/assets/ad2107c7-bab8-483f-b67e-57b23735651a" />
 
