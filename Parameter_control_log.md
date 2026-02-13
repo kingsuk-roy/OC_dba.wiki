@@ -49,6 +49,7 @@ Again alter the database into open state then it will read all the datafiles.
 <br>
 ## Different Method
 <br><br><br><br>
+
 ### Creating control files:
 <br>
 Control file is the heart of our database, when any database created by default two control file created, we will create another control file for our safety as its more important, if control file got crash or maybe damage then we get back from that file, we will create that file in different path and different name.
