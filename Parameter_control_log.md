@@ -6,6 +6,7 @@ There are two types of parameter files 1)spfile 2)pfile.
 
  showing my database running with spfile, when any database instance startup at first it check spfile is there or not, if not there then check foe pfile and get started.
 
+## Database startup process
 in startup process, there are three steps:
 
 At first no-mount state there only check for parameter files, check for pfile or spfile if its missing not get start,. Read the parameter and instance turned into no-mount state.
