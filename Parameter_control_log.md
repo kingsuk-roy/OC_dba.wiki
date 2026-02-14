@@ -17,6 +17,16 @@ in startup process, there are three steps:
 
 <img width="830" height="332" alt="image" src="https://github.com/user-attachments/assets/ccce9d89-6ef2-4c65-a4cd-ce60f8a52c8e" />
 
+# Log files:
+<img width="1011" height="545" alt="image" src="https://github.com/user-attachments/assets/5d0c0674-3013-4705-bdb6-1631a73b85ed" />
+
+When any database created by default there three log file created with one member each group.
+
+1. redo01.log
+2. redo02.log
+3. redo03.log
+logfile also very important part in our database, all the redo entities getting stored there, at the time of instance recovery its help, SMON check in files whatever redo entities not written in control files and header of data files.
+
 <img width="929" height="616" alt="image" src="https://github.com/user-attachments/assets/3148c9f0-603c-4cf4-895f-269d894b4732" />
 
 ## From that two table adding both we can check our group, size, status, member path etc  
