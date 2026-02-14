@@ -4,7 +4,7 @@ There are two types of parameter files 1)spfile 2)pfile.
 
 <img width="785" height="148" alt="image" src="https://github.com/user-attachments/assets/ddba8323-d2e3-4367-85ee-f01f3002b25a" />
 
- showing my database running with spfile, when any database instance startup at first it check spfile is there or not, if not there then check foe pfile and get started.
+ showing my database running with spfile, when any database instance startup at first it check spfile is there or not, if not there then check for pfile and get started.
 
 ## Database startup process
 in startup process, there are three steps:
