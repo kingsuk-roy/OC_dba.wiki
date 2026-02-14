@@ -68,6 +68,8 @@ Here log group 1 two member are there member 1 and member 2, both same size, sam
 <br>
 ## Different Method
 <br><br><br><br>
+
+
 # Creating control files:
 <br>
 Control file is the heart of our database, when any database created by default two control file created, but here below image already created one control file ago, we will create another control file for our safety as its more important, if control file got crash or maybe damage then we get back from that file, we will create that file in different path and different name.
@@ -86,27 +88,4 @@ Creating the the path manually have to copy from control01 to control04
 **Now again startup the database now its showing the new created control file.**
 <img width="820" height="411" alt="image" src="https://github.com/user-attachments/assets/b9ad6086-29bd-41dd-a5e0-552968819cc3" />
 
-
-# Oracle Database Architecture (Starting process, parameter file, system views)
-
-## What is Parameter File?
-
-A parameter file is a file that stores the settings and configuration values of a database.
-
-## It tells the database:
-
-1. How much memory to use  
-2. What the database name is  
-3. How many users can connect  
-4. Where important files are located  
-5. How background processes should run  
-
-## Parameter Files = Database Settings File  
-
-
-
-kingsuk
-
-
- 
 
