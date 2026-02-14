@@ -68,8 +68,7 @@ Here log group 1 two member are there member 1 and member 2, both same size, sam
 <br>
 ## Different Method
 <br><br><br><br>
-
-### ### Creating control files:
+# Creating control files:
 <br>
 Control file is the heart of our database, when any database created by default two control file created, but here below image already created one control file ago, we will create another control file for our safety as its more important, if control file got crash or maybe damage then we get back from that file, we will create that file in different path and different name.
 <img width="820" height="307" alt="image" src="https://github.com/user-attachments/assets/861449f7-0334-4446-9a58-9bc5d101b8f4" />
