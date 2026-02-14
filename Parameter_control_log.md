@@ -9,11 +9,11 @@ There are two types of parameter files 1)spfile 2)pfile.
 ## Database startup process
 in startup process, there are three steps:
 
-At first no-mount state there only check for parameter files, check for pfile or spfile if its missing not get start,. Read the parameter and instance turned into no-mount state.
+1. At first no-mount state there only check for parameter files, check for spfile if its missing, then search for pfile and get started with pfile, if both found database will not start. Read the parameter and database instance turned into no-mount state.
 
-If alter database into mount state there read all the control files, all the control files have to be the same content if any discerpency it will not start through error. In mount state we get to see all the dynamic view of database.
+2. After that alter database into mount state there read all the control files, all the control files have to be the same content if any miss match it will not start through error. In mount state we get to see all the dynamic view of database no static view available on that time.
 
-Again alter the database into open state then it will read all the datafiles.
+3. Again alter the database into open state then it will read all the datafiles also get to see all the static and dynamic view both.
 
 <img width="830" height="332" alt="image" src="https://github.com/user-attachments/assets/ccce9d89-6ef2-4c65-a4cd-ce60f8a52c8e" />
 
