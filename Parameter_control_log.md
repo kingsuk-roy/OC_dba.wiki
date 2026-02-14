@@ -1,4 +1,4 @@
-### Parameter files: 
+# Parameter files: 
 Parameter files are the configuration file, stored all the initial settings and parameter how the database instance will operates.
 There are two types of parameter files 1)spfile 2)pfile.
 
