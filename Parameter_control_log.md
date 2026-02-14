@@ -48,6 +48,7 @@ From the below images get to see the logfiles
 <img width="940" height="432" alt="image" src="https://github.com/user-attachments/assets/11487098-2f86-432f-80d4-d763ff37f8a8" />
 
 ## Adding the member in the group:  
+### Reason for adding member in group for safety and instance recovery, if any disk fail we can get data from another, as in one group all member get same space and written exactly same content with two or three whatever members are there. One more thing each member in group path should be different then we get back the data if one disk damage if in same disk then hard to get back.  
 
 <img width="940" height="342" alt="image" src="https://github.com/user-attachments/assets/50265c63-30f2-42ae-ba78-549dc3a2bb01" />
 
