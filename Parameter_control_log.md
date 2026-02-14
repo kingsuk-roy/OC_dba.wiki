@@ -83,7 +83,11 @@ A parameter file is a file that stores the settings and configuration values of 
 4. Where important files are located  
 5. How background processes should run  
 
-## Parameter Files = Database Settings File  kingsuk
+## Parameter Files = Database Settings File  
+
+
+
+kingsuk
 
 
  
