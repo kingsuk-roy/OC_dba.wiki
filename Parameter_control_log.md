@@ -23,6 +23,7 @@ in startup process, there are three steps:
 
 <img width="940" height="280" alt="image" src="https://github.com/user-attachments/assets/d3fb53b1-c35c-448a-b9a6-bf9686e32a45" />
 <br><br>
+
 ## Now we will change the log sequence, manually we can change. 
 <img width="940" height="365" alt="image" src="https://github.com/user-attachments/assets/4c37e7b3-6425-4a38-a2f6-f0de549be643" />
 <br><br>
