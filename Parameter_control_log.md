@@ -69,5 +69,22 @@ Creating the the path manually have to copy from control01 to control04
 <img width="820" height="411" alt="image" src="https://github.com/user-attachments/assets/b9ad6086-29bd-41dd-a5e0-552968819cc3" />
 
 
+# Oracle Database Architecture (Starting process, parameter file, system views)
+
+## What is Parameter File?
+
+A parameter file is a file that stores the settings and configuration values of a database.
+
+## It tells the database:
+
+1. How much memory to use  
+2. What the database name is  
+3. How many users can connect  
+4. Where important files are located  
+5. How background processes should run  
+
+## Parameter Files = Database Settings File
+
+
  
 
