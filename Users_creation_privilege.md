@@ -8,7 +8,7 @@ Create user “Kingsuk” identified by “whatever password”, it will be crea
 
 <img width="940" height="574" alt="image" src="https://github.com/user-attachments/assets/af73fb47-eb82-4ab8-9391-c97618131ad3" />
 
-## Right now not give any kind of privilege means permission or right to the user that’s why when try to logged in getting error. Its showing there are no create session privilege means logged permission not given by admin.
+### Till now not give any kind of privilege means permission or right to the user that’s why when try to logged in getting error. Its showing there are no create session privilege means logged permission not given by admin.
 
 <img width="790" height="189" alt="image" src="https://github.com/user-attachments/assets/677433fc-3a4b-43af-b662-ae6eda07a475" />
 
