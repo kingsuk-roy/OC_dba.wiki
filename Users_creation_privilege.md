@@ -38,3 +38,7 @@ Now connected with “roy” user, but “roy” user don’t have permission or
 
 ### Which user have what kind of system privilege that we get to know from “dba_sys_privs”, like user “kingsuk” have create session, create view, create table that system privilege.
 <img width="940" height="173" alt="image" src="https://github.com/user-attachments/assets/f3de71c9-9001-4978-b832-41d8d20ae0bf" />
+
+====================================================================
+
+
