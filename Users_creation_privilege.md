@@ -41,4 +41,44 @@ Now connected with “roy” user, but “roy” user don’t have permission or
 
 ====================================================================
 
+How to provide any user some kind of admin access, like the user joined as a Manager , providing him some admin privilege that he can provide that privilege some users who are working under his team. For that have to use the command 
+# create user manager identified by oracle quota unlimited on users;
+# grant create session, create table to manager with admin option;
+
+Role: Maybe at a time there are 30 new people join, so all those user have to provide some privilege, its very difficult to provide one by one  all those 30 users, so for that we create one role, on that role there should be some privilege as a example some basic privilege are there which provide all the users, so that role will provide all the users. Roles like a bunch of privilege.
+# create role mgr;
+# grant create session, create table to mgr;
+# grant mgr to Kingsuk; (whatever user name should be there we want to provide)
+So whatever privilege are there in “mgr” role that should be in Kingsuk.
+Now granting to “mgr ” role to select on “hr” users “employees” table fetching the data. Then “Kingsuk ” user also get the same privilege, will check below.
+
+<img width="878" height="441" alt="image" src="https://github.com/user-attachments/assets/cdb53cfe-9045-4c3f-afd7-b1d290f2e22f" />
+
+Now we are going to create another role name “dev”, in “dev” role there are some different privilege, we can grant one role to another role, here we grant “dev” to “mgr” , for that whatever privilege are getting user from “mgr” role after that user will get both role privileges.
+
+<img width="846" height="559" alt="image" src="https://github.com/user-attachments/assets/297a8b32-b9a0-48ad-9844-880ad6d06514" />
+
+Now we check which user have what kind of objects(like table, index). From table  “dba_objects” we get know how much tables are there for specific user, apart table also so many objects are there.
+
+<img width="1079" height="308" alt="image" src="https://github.com/user-attachments/assets/a1958985-074b-490d-ac3a-fd900ef4cfbb" />
+
+From that above pic, we can concat as per our requirement, like if we want to provide any user privilege from other users all table maybe there more than hundred table are there if provide one by one it will be very difficult for that use above format.
+If we want to store any sql query output for that at first
+Create one path : spool /home/oracle/hr_grant.sql 
+
+After that have to run the query, and “spool off” automatically it will get stored in mentioned path from there we can use for future.
+## Some views regarding users and users related ##
+1)	Regarding how many users are there in our database, all the users default table space, temp tablespace etc from “dba_users”.
+2)	Regarding which kind of system privilege have the user that get to know “dba_sys_privs”.
+3)	Which kind of object privilege have the user get to know “dba_tab_privs”.
+4)	Users have what kind “role” all the details get to know from “dba_role_privs”.
+5)	Within roles what kind of roles are there that get to know “role_role_privs”
+6)	Any roles have what kind of sys privilege that get to know “role_sys_privs”.
+7)	Roles have what kind of object privilege that get to know “role_tab_privs”.
+8)	How much quota are there, how much available all the details “dba_ts_quotas”.
+
+
+
+
+
 
