@@ -9,6 +9,7 @@
 <img width="940" height="191" alt="image" src="https://github.com/user-attachments/assets/56a0d0ff-a8fb-4bcf-a452-47a0784e9c63" />
 
 **Two types of resource are there **
+
 **1)	Kernel**
 **2)	Password**
 **Kernel related means its totally performance related parameter in profile. And control system resources, CPU, session, ideltime.**
