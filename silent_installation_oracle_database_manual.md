@@ -7,6 +7,7 @@
 useradd -u 54321 -g oinstall -G dba,oper oracle
 We change the password 
 “Passwd oracle” and put the new password
+
 <img width="460" height="119" alt="image" src="https://github.com/user-attachments/assets/71a16bd0-ae86-4012-ad89-7d51255b5f67" />
 
 **After that we have to go that file and put some parameter at the end**
