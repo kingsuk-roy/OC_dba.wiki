@@ -1,5 +1,6 @@
 **At first we have to create group in root mount point**
 **groupadd -g 54321 oinstall //groupadd -g 54322 dba // groupadd -g 54323 oper**
+
 <img width="403" height="89" alt="image" src="https://github.com/user-attachments/assets/375d6c68-cb47-4a43-a85c-359f141d3d3b" />
 
 **After that we create one user oracle**
