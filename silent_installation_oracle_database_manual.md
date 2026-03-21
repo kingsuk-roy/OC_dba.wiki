@@ -182,6 +182,7 @@ Characterset : AL32UTF8
 <img width="836" height="400" alt="image" src="https://github.com/user-attachments/assets/99b6ee19-2320-4987-8d07-e3307f92a3e5" />
 
 **We have execute that scripted folder, its reflecting database created, its automatically created all the control file and data file in the mentioned path.**
+
 <img width="691" height="373" alt="image" src="https://github.com/user-attachments/assets/d8920b36-7ffa-43d5-9242-c80c37d36b13" />
 
 **See the difference below, before there was no file in base location showing zero after creation database automatically all the data files and control file and redo log file reflecting over there.**
