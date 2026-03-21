@@ -13,6 +13,7 @@ We change the password
 **After that we have to go that file and put some parameter at the end**
 
 vi /etc/sysctl.conf  we open the file set below parameter
+
 fs.file-max = 6815744
 kernel.sem = 250 32000 100 128
 kernel.shmmni = 4096
