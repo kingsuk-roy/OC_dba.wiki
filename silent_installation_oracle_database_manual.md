@@ -27,10 +27,13 @@ net.core.wmem_max = 1048576
 <img width="551" height="401" alt="image" src="https://github.com/user-attachments/assets/cea2b5a3-c14c-4de5-9a11-e2f8a47cfec8" />
 
 **Now we have to set all the parameter for that**
+
 **Command : sysctl -p**
+
 **We have to check security related parameter**
 
 vi /etc/security/limits.conf open with this 
+
 oracle soft nofile 1024
 oracle hard nofile 65536
 oracle soft nproc 2047
