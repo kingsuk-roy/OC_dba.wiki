@@ -15,13 +15,21 @@ We change the password
 vi /etc/sysctl.conf  we open the file set below parameter
 
 fs.file-max = 6815744
+
 kernel.sem = 250 32000 100 128
+
 kernel.shmmni = 4096
+
 kernel.shmall = 1073741824
+
 kernel.shmmax = 4398046511104
+
 net.core.rmem_default = 262144
+
 net.core.rmem_max = 4194304
+
 net.core.wmem_default = 262144
+
 net.core.wmem_max = 1048576
 
 <img width="551" height="401" alt="image" src="https://github.com/user-attachments/assets/cea2b5a3-c14c-4de5-9a11-e2f8a47cfec8" />
