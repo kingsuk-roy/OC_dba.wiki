@@ -35,8 +35,7 @@ net.core.wmem_max = 1048576
 vi /etc/security/limits.conf open with this 
 
 oracle soft nofile 1024
-oracle hard nofile 65536
-oracle soft nproc 2047
+oracle hard nofile 65536 oracle soft nproc 2047
 oracle hard nproc 16384
 oracle soft stack 10240
 
