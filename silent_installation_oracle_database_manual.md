@@ -94,6 +94,7 @@ Comm: export ORACLE_HOME=/u01/app/oracle/product/19.0.0/dbhome_1
 cp $ORACLE_HOME/install/response/db_install.rsp /home/oracle/
 
 **Like below**
+
 <img width="876" height="328" alt="image" src="https://github.com/user-attachments/assets/b05938dd-3d77-4f9e-9aad-797a83e4e8f1" />
 
 **In our oracle home location one rsp file is created we have to edit that parameter below command**
@@ -112,6 +113,7 @@ oracle.install.db.OSOPER_GROUP=oper
 DECLINE_SECURITY_UPDATES=true
 
 **like below**
+
 <img width="784" height="463" alt="image" src="https://github.com/user-attachments/assets/485951ee-8262-4607-9c22-c6abc0fcb8c1" />
 
 **After that we run the installer by below command, first time fully and second time upto silent.**
@@ -126,6 +128,7 @@ here inventory path already exist for that we have to remove all the directory a
 rm -r /u01/app/oracle/oraInventory*
 
 like below
+
 <img width="666" height="196" alt="image" src="https://github.com/user-attachments/assets/93e916a2-ae08-4a0d-af16-820b4a4b7c5c" />
 
 ****Now we have to export oracle_home, oracle_base and host name****
