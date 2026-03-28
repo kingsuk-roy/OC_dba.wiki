@@ -11,6 +11,7 @@ Then again click on next, nothing have to do here.
 <img width="940" height="684" alt="image" src="https://github.com/user-attachments/assets/d149eb0c-1748-4634-b04e-0d153835631a" />
 
 We have to set our global database name and sid name, mainly we use both same. Create container databse should be uncheck.
+
 <img width="778" height="572" alt="image" src="https://github.com/user-attachments/assets/3f224527-ba69-4ea1-936d-04c7b67df4ab" />
 
 We have to check second option and click on next.
