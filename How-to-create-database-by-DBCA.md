@@ -3,12 +3,15 @@
 ### At first we have to go bin directory and there we have to type the command “./dbca” it will create database automatically. This type of page will come up.
 <img width="940" height="471" alt="image" src="https://github.com/user-attachments/assets/c8ddf4a4-3023-4faa-ba1a-e3db209120f3" />
 
+
 ### Create database first option and click on next.
 ### After that have to click on advance configuration and next.
 <img width="940" height="655" alt="image" src="https://github.com/user-attachments/assets/e7be8217-d7db-4b28-b367-79465af291f2" />
 
+
 ### Then again click on next, nothing have to do here.
 <img width="940" height="684" alt="image" src="https://github.com/user-attachments/assets/d149eb0c-1748-4634-b04e-0d153835631a" />
+
 
 We have to set our global database name and sid name, mainly we use both same. Create container databse should be uncheck.
 
