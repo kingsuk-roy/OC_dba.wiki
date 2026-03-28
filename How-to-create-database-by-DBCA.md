@@ -1,6 +1,6 @@
 # How to create database by dbca(Database configuration assistance)
 
-At first we have to go bin directory and there we have to type the command “./dbca” it will create database automatically. This type of page will come up.
+**At first we have to go bin directory and there we have to type the command “./dbca” it will create database automatically. This type of page will come up.**
 <img width="940" height="471" alt="image" src="https://github.com/user-attachments/assets/c8ddf4a4-3023-4faa-ba1a-e3db209120f3" />
 
 Create database first option and click on next.
