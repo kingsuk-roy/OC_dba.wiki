@@ -18,7 +18,7 @@
 
 
 
-We have to set our global database name and sid name, mainly we use both same. Create container databse should be uncheck.
+### We have to set our global database name and sid name, mainly we use both same. Create container databse should be uncheck.
 
 <img width="778" height="572" alt="image" src="https://github.com/user-attachments/assets/3f224527-ba69-4ea1-936d-04c7b67df4ab" />
 
