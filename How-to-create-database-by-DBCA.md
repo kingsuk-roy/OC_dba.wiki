@@ -6,6 +6,9 @@
 
 
 ### Create database first option and click on next.
+
+
+
 ### After that have to click on advance configuration and next.
 <img width="940" height="655" alt="image" src="https://github.com/user-attachments/assets/e7be8217-d7db-4b28-b367-79465af291f2" />
 
