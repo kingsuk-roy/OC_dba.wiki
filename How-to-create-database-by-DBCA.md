@@ -1,0 +1,1 @@
+How to create database by dbca(Database configuration assistance)# 
