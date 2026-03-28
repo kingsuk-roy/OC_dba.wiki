@@ -3,7 +3,7 @@
 **At first we have to go bin directory and there we have to type the command “./dbca” it will create database automatically. This type of page will come up.**
 <img width="940" height="471" alt="image" src="https://github.com/user-attachments/assets/c8ddf4a4-3023-4faa-ba1a-e3db209120f3" />
 
-Create database first option and click on next.
+### Create database first option and click on next.
 After that have to click on advance configuration and next.
 <img width="940" height="655" alt="image" src="https://github.com/user-attachments/assets/e7be8217-d7db-4b28-b367-79465af291f2" />
 
