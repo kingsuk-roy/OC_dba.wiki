@@ -216,10 +216,14 @@ Successfully installation oracle it look like this below
 
 # Method 1
 ## Now we will create database silently for that we have go to bin location there run the script
-
+```
 cd /u01/app/oracle/product/19.0.0/dbhome_1/bin
-comm: ./dbca -silent -createDatabase -templateName General_Purpose.dbc -gdbName shadb -sid shadb -sysPassword Oracle123$ -systemPassword Oracle123$ -emConfiguration NONE -datafileDestination /u01/app/oracle/oradata/SHADB -storageType FS -characterSet AL32UTF8 -memoryPercentage 30
+```
+**Here we have to run the script**
+```
+./dbca -silent -createDatabase -templateName General_Purpose.dbc -gdbName shadb -sid shadb -sysPassword Oracle123$ -systemPassword Oracle123$ -emConfiguration NONE -datafileDestination /u01/app/oracle/oradata/SHADB -storageType FS -characterSet AL32UTF8 -memoryPercentage 30
 <img width="940" height="53" alt="image" src="https://github.com/user-attachments/assets/eabe3c0b-8158-4435-a771-0deafdddd243" />
+```
 
 Here global databse name : shadb
 Sid name : shadb
