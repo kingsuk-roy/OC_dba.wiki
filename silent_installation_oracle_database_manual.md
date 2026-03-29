@@ -1,10 +1,24 @@
 **At first we have to create group in root mount point**
 **groupadd -g 54321 oinstall //groupadd -g 54322 dba // groupadd -g 54323 oper**
 
+```
+groupadd -g 54321 oinstall
+```
+```
+groupadd -g 54322 dba
+```
+```
+groupadd -g 54323 oper
+```
+
 <img width="403" height="89" alt="image" src="https://github.com/user-attachments/assets/375d6c68-cb47-4a43-a85c-359f141d3d3b" />
 
 **After that we create one user oracle**
+
 useradd -u 54321 -g oinstall -G dba,oper oracle
+```
+useradd -u 54321 -g oinstall -G dba,oper oracle
+```
 We change the password 
 “Passwd oracle” and put the new password
 
@@ -14,6 +28,7 @@ We change the password
 
 vi /etc/sysctl.conf  we open the file set below parameter
 
+```
 fs.file-max = 6815744
 
 kernel.sem = 250 32000 100 128
@@ -31,6 +46,7 @@ net.core.rmem_max = 4194304
 net.core.wmem_default = 262144
 
 net.core.wmem_max = 1048576
+```
 
 <img width="551" height="401" alt="image" src="https://github.com/user-attachments/assets/cea2b5a3-c14c-4de5-9a11-e2f8a47cfec8" />
 
@@ -42,6 +58,7 @@ net.core.wmem_max = 1048576
 
 vi /etc/security/limits.conf open with this 
 
+```
 oracle soft nofile 1024
 
 oracle hard nofile 65536
@@ -51,55 +68,83 @@ oracle soft nproc 2047
 oracle hard nproc 16384
 
 oracle soft stack 10240
+```
+
 
 <img width="585" height="276" alt="image" src="https://github.com/user-attachments/assets/5073f106-04d1-4d69-87ea-4c895bd588b4" />
 
-### Now we have to create one directory path 
+### Now we have to create two directory path home location and orainventory location, after that have to change the ownership and permission.
+```
+mkdir -p /u01/app/oracle/product/19.0.0/dbhome_1
+```
+```
+mkdir -p /u01/app/oraInventory
+```
+```
+chown -R oracle:oinstall /u01
+```
+```
+chmod -R 775 /u01
+```
 
-**mkdir -p /u01/app/oracle/product/19.0.0/dbhome_1**
-**mkdir -p /u01/app/oraInventory**
-**chown -R oracle:oinstall /u01**
-**chmod -R 775 /u01**
 
-**we have to go home location and there unzip the zip file there**
+**Now we have to go home location and there unzip the zip file there**
+``` 
+cd /u01/app/oracle/product/19.0.0/dbhome_1
+```
+**And there have to type command, 'software' is the share folder path where zip file is present.**
+
+**unzip/media/software/linux**
+
 <img width="870" height="93" alt="image" src="https://github.com/user-attachments/assets/48e2ef4d-52e3-40aa-a01c-be959e0f8ea8" />
 
-**After unzip it will came like that below**
+**After unzip it will looks like below**
+
 <img width="775" height="203" alt="image" src="https://github.com/user-attachments/assets/d03e9c67-7c9f-4441-8858-92abc9690675" />
 
-Now we have install all the file, prior we have to check connection is there or not.
-Command: 
-
+**Now we have install all the file from yum install by below command, prior we have to check connection is there or not, if its not there we have connect**
+ 
+```
 yum install -y binutils gcc gcc-c++ glibc glibc-devel ksh \
 libaio libaio-devel libgcc libnsl libnsl2 libstdc++ \
 libstdc++-devel make sysstat unixODBC unixODBC-devel \
 elfutils-libelf elfutils-libelf-devel
+```
 
-**after installation all the file its look like below**
+**after installation all the file its look like below, and showing complete**
+
 <img width="823" height="321" alt="image" src="https://github.com/user-attachments/assets/fda3d118-5edc-4f7c-8a94-c239ff1a62af" />
 
 **Now we have to change the permission and ownership by command**
 chmod -R 755 /u01
 chown -R oracle:oinstall  /u01
 
-**whatever rpm we installed it perfectly completed or not we will check by command**
+**whatever rpm we installed it perfectly completed or not we will check by below command, it will reflect as below**
+```
 rpm -qa |grep gcc
+```
 <img width="483" height="146" alt="image" src="https://github.com/user-attachments/assets/81a9dcf8-8d3e-4e54-ae18-eacca35c671c" />
 
 ## All things installed perfectly, we have restart the system and logged with created user “oracle” 
 
-After logged in “oracle” user we have to go the home location, if search by 
-“echo $ORACLE_HOME” no path found , we have to manually export that home location path.
-Comm: export ORACLE_HOME=/u01/app/oracle/product/19.0.0/dbhome_1
+After logged in “oracle” user we have to go the home location, will search by 
+“echo $ORACLE_HOME” if no path found , we have to manually export that home location path.
+```
+export ORACLE_HOME=/u01/app/oracle/product/19.0.0/dbhome_1
+```
+now we have to copy 'rsp' file to oracle home location by below command.
+```
 cp $ORACLE_HOME/install/response/db_install.rsp /home/oracle/
-
+```
 **Like below**
 
 <img width="876" height="328" alt="image" src="https://github.com/user-attachments/assets/b05938dd-3d77-4f9e-9aad-797a83e4e8f1" />
 
-**In our oracle home location one rsp file is created we have to edit that parameter below command**
+**Now In our oracle home location one rsp file is created we have to edit that parameter and pasted that below prompt**
+
 **Open by vi editor : vi /home/oracle/db_install.rsp**
 
+```
 oracle.install.option=INSTALL_DB_SWONLY
 ORACLE_HOSTNAME=your_hostname
 UNIX_GROUP_NAME=oinstall
@@ -111,39 +156,59 @@ oracle.install.db.InstallEdition=EE
 oracle.install.db.OSDBA_GROUP=dba
 oracle.install.db.OSOPER_GROUP=oper
 DECLINE_SECURITY_UPDATES=true
+```
 
 **like below**
 
 <img width="784" height="463" alt="image" src="https://github.com/user-attachments/assets/485951ee-8262-4607-9c22-c6abc0fcb8c1" />
 
-**After that we run the installer by below command, first time fully and second time upto silent.**
-Comm: ./runInstaller -silent -responseFile /home/oracle/db_install.rsp
-Comm: ./runInstaller -silent
+
+## Now we run the installer silently by below command, first time fully and second time upto silent.
+```
+./runInstaller -silent -responseFile /home/oracle/db_install.rsp
+```
+```
+./runInstaller -silent
+```
 
 **Logged in oracle user we have to create two directory path** 
-
+```
 mkdir /u01/app/oracle/oradata
+```
+```
 mkdir /u01/app/oracle/oraInventory
-here inventory path already exist for that we have to remove all the directory and contents inside that
+```
+here inventory path already exist for that we have to remove all the directory and contents inside that by below command.
+```
 rm -r /u01/app/oracle/oraInventory*
-
+```
 like below
 
 <img width="666" height="196" alt="image" src="https://github.com/user-attachments/assets/93e916a2-ae08-4a0d-af16-820b4a4b7c5c" />
 
 ****Now we have to export oracle_home, oracle_base and host name****
 **In dbhome location we to do all the export**
-**export ORACLE_HOME=/u01/app/oracle/product/19.0.0/dbhome_1**
-**export ORACLE_BASE=/u01/app/oracle**
-**export ORACLE_HOSTNAME=localhosdt.localdomain (whatever the host name have to put)**
+```
+export ORACLE_HOME=/u01/app/oracle/product/19.0.0/dbhome_1
+```
+```
+export ORACLE_BASE=/u01/app/oracle
+```
+**(whatever the host name have to put)**
+```
+export ORACLE_HOSTNAME=localhosdt.localdomain 
+```
 
-### After creating all home location we have to run below silent installer script
-**./runInstaller -ignorePrereq -waitforcompletion -silent -responseFile ${ORACLE_HOME}/install/response/db_install.rsp   oracle.install.option=INSTALL_DB_SWONLY ORACLE_HOSTNAME=${ORACLE_HOSTNAME} UNIX_GROUP_NAME=oinstall INVENTORY_LOCATION=${ORA_INVENTORY} SELECTED_LANGUAGES=en,en_GB ORACLE_HOME=${ORACLE_HOME} ORACLE_BASE=${ORACLE_BASE} oracle.install.db.InstallEdition=EE oracle.install.db.OSDBA_GROUP=dba oracle.install.db.OSBACKUPDBA_GROUP=dba oracle.install.db.OSDGDBA_GROUP=dba oracle.install.db.OSKMDBA_GROUP=dba oracle.install.db.OSRACDBA_GROUP=dba SECURITY_UPDATES_VIA_MYORACLESUPPORT=false DECLINE_SECURITY_UPDATES=true**
+### After creating all home location we have to run below silent installer script from dbhome_1 location.
+```
+./runInstaller -ignorePrereq -waitforcompletion -silent -responseFile ${ORACLE_HOME}/install/response/db_install.rsp   oracle.install.option=INSTALL_DB_SWONLY ORACLE_HOSTNAME=${ORACLE_HOSTNAME} UNIX_GROUP_NAME=oinstall INVENTORY_LOCATION=${ORA_INVENTORY} SELECTED_LANGUAGES=en,en_GB ORACLE_HOME=${ORACLE_HOME} ORACLE_BASE=${ORACLE_BASE} oracle.install.db.InstallEdition=EE oracle.install.db.OSDBA_GROUP=dba oracle.install.db.OSBACKUPDBA_GROUP=dba oracle.install.db.OSDGDBA_GROUP=dba oracle.install.db.OSKMDBA_GROUP=dba oracle.install.db.OSRACDBA_GROUP=dba SECURITY_UPDATES_VIA_MYORACLESUPPORT=false DECLINE_SECURITY_UPDATES=true
+```
 
 Successfully installation oracle it look like this below
 <img width="940" height="340" alt="image" src="https://github.com/user-attachments/assets/080c8f2e-e511-4419-93e0-39c91f54268a" />
 
-**Now script is showing we have to execute from root user**
+**Now script is showing we have to execute from root user, for that we have to su user as root, two script (.sh) reflecting after finally installed page, there have to copy and pasted and press enter, it will execute automatically**
+
 <img width="940" height="151" alt="image" src="https://github.com/user-attachments/assets/b0fb3bf2-b031-4b43-8c2b-221d7749e4ef" />
 
 ### Finally oracle application installed silently
