@@ -31,7 +31,8 @@
 ## 5.	How oracle allocate memory dynamically.
 **	Oracle allocates memory dynamically using Automatic Memory Management (AMM) or Automatic Shared Memory Management (ASMM), depending on how the database is configured.**
 
-**Like initially SGA size is 10GB, its allocated like shared pool 3G, buffer cache 5G and etc **
+**Like initially SGA size is 10GB, its allocated like shared pool 3G, buffer cache 5G and etc.**
+
 **After some time so many new sql query came and parsing happening so shared pool in under pressure at that point of time MMAN came into the picture and increase the share pool size 3G to 4G also increase dynamically all the parameters, like that way it will work.**
 
 ## 6.	What is AMM,ASMM,MMAN and there difference.
