@@ -1,4 +1,4 @@
-# At first one main schema nee to create:
+# At first one main schema have to create:
 
 ## “SHADMIN” user got created also connected from this user.
 
